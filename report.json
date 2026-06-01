@@ -1,0 +1,351 @@
+{
+  "report_type": "TIME_BASED_REPORT",
+  "source_info": {
+    "frameCount": 3848,
+    "fps": 29.97,
+    "video_duration_formatted": "00:02:08",
+    "analysis_timestamp": "2026-05-30T09:29:32.277469"
+  },
+  "detections": [
+    {
+      "startFrame": 239,
+      "endFrame": 270,
+      "start_time": "00:00:08",
+      "end_time": "00:00:09",
+      "time_interval": "00:00:08 - 00:00:09",
+      "class": "DRUGS",
+      "subclass": "alcohol",
+      "confidence": 0.058,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 579,
+      "endFrame": 690,
+      "start_time": "00:00:19",
+      "end_time": "00:00:23",
+      "time_interval": "00:00:19 - 00:00:23",
+      "class": "TERRORISM",
+      "subclass": "extremism",
+      "confidence": 0.98,
+      "type": "AUDIO"
+    },
+    {
+      "startFrame": 752,
+      "endFrame": 810,
+      "start_time": "00:00:25",
+      "end_time": "00:00:27",
+      "time_interval": "00:00:25 - 00:00:27",
+      "class": "TERRORISM",
+      "subclass": "extremism",
+      "confidence": 0.98,
+      "type": "AUDIO"
+    },
+    {
+      "startFrame": 869,
+      "endFrame": 900,
+      "start_time": "00:00:29",
+      "end_time": "00:00:30",
+      "time_interval": "00:00:29 - 00:00:30",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.248,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 989,
+      "endFrame": 1109,
+      "start_time": "00:00:33",
+      "end_time": "00:00:37",
+      "time_interval": "00:00:33 - 00:00:37",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.458,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 1138,
+      "endFrame": 1169,
+      "start_time": "00:00:38",
+      "end_time": "00:00:39",
+      "time_interval": "00:00:38 - 00:00:39",
+      "class": "DRUGS",
+      "subclass": "smoking",
+      "confidence": 0.065,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 1198,
+      "endFrame": 1229,
+      "start_time": "00:00:40",
+      "end_time": "00:00:41",
+      "time_interval": "00:00:40 - 00:00:41",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.105,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 1348,
+      "endFrame": 1409,
+      "start_time": "00:00:45",
+      "end_time": "00:00:47",
+      "time_interval": "00:00:45 - 00:00:47",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.1,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 1414,
+      "endFrame": 1482,
+      "start_time": "00:00:47",
+      "end_time": "00:00:49",
+      "time_interval": "00:00:47 - 00:00:49",
+      "class": "TERRORISM",
+      "subclass": "extremism",
+      "confidence": 0.98,
+      "type": "AUDIO"
+    },
+    {
+      "startFrame": 1438,
+      "endFrame": 1439,
+      "start_time": "00:00:48",
+      "end_time": "00:00:48",
+      "time_interval": "00:00:48 - 00:00:48",
+      "class": "DRUGS",
+      "subclass": "smoking",
+      "confidence": 0.115,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 1468,
+      "endFrame": 1529,
+      "start_time": "00:00:49",
+      "end_time": "00:00:51",
+      "time_interval": "00:00:49 - 00:00:51",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.173,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 1618,
+      "endFrame": 1679,
+      "start_time": "00:00:54",
+      "end_time": "00:00:56",
+      "time_interval": "00:00:54 - 00:00:56",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.135,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 1798,
+      "endFrame": 1799,
+      "start_time": "00:01:00",
+      "end_time": "00:01:00",
+      "time_interval": "00:01:00 - 00:01:00",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.059,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 1888,
+      "endFrame": 2128,
+      "start_time": "00:01:03",
+      "end_time": "00:01:11",
+      "time_interval": "00:01:03 - 00:01:11",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.565,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 2217,
+      "endFrame": 2218,
+      "start_time": "00:01:14",
+      "end_time": "00:01:14",
+      "time_interval": "00:01:14 - 00:01:14",
+      "class": "DRUGS",
+      "subclass": "smoking",
+      "confidence": 0.088,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 2277,
+      "endFrame": 2278,
+      "start_time": "00:01:16",
+      "end_time": "00:01:16",
+      "time_interval": "00:01:16 - 00:01:16",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.058,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 2285,
+      "endFrame": 2342,
+      "start_time": "00:01:16",
+      "end_time": "00:01:18",
+      "time_interval": "00:01:16 - 00:01:18",
+      "class": "TERRORISM",
+      "subclass": "extremism",
+      "confidence": 0.98,
+      "type": "AUDIO"
+    },
+    {
+      "startFrame": 2307,
+      "endFrame": 2518,
+      "start_time": "00:01:17",
+      "end_time": "00:01:24",
+      "time_interval": "00:01:17 - 00:01:24",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.512,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 2607,
+      "endFrame": 2638,
+      "start_time": "00:01:27",
+      "end_time": "00:01:28",
+      "time_interval": "00:01:27 - 00:01:28",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.057,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 2727,
+      "endFrame": 2758,
+      "start_time": "00:01:31",
+      "end_time": "00:01:32",
+      "time_interval": "00:01:31 - 00:01:32",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.152,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 2907,
+      "endFrame": 2908,
+      "start_time": "00:01:37",
+      "end_time": "00:01:37",
+      "time_interval": "00:01:37 - 00:01:37",
+      "class": "DRUGS",
+      "subclass": "smoking",
+      "confidence": 0.049,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 2967,
+      "endFrame": 2968,
+      "start_time": "00:01:39",
+      "end_time": "00:01:39",
+      "time_interval": "00:01:39 - 00:01:39",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.133,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 2996,
+      "endFrame": 3027,
+      "start_time": "00:01:40",
+      "end_time": "00:01:41",
+      "time_interval": "00:01:40 - 00:01:41",
+      "class": "DRUGS",
+      "subclass": "smoking",
+      "confidence": 0.191,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 3026,
+      "endFrame": 3027,
+      "start_time": "00:01:41",
+      "end_time": "00:01:41",
+      "time_interval": "00:01:41 - 00:01:41",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.078,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 3056,
+      "endFrame": 3057,
+      "start_time": "00:01:42",
+      "end_time": "00:01:42",
+      "time_interval": "00:01:42 - 00:01:42",
+      "class": "DRUGS",
+      "subclass": "smoking",
+      "confidence": 0.036,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 3056,
+      "endFrame": 3237,
+      "start_time": "00:01:42",
+      "end_time": "00:01:48",
+      "time_interval": "00:01:42 - 00:01:48",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.238,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 3326,
+      "endFrame": 3327,
+      "start_time": "00:01:51",
+      "end_time": "00:01:51",
+      "time_interval": "00:01:51 - 00:01:51",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.044,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 3386,
+      "endFrame": 3387,
+      "start_time": "00:01:53",
+      "end_time": "00:01:53",
+      "time_interval": "00:01:53 - 00:01:53",
+      "class": "DRUGS",
+      "subclass": "alcohol",
+      "confidence": 0.13,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 3446,
+      "endFrame": 3477,
+      "start_time": "00:01:55",
+      "end_time": "00:01:56",
+      "time_interval": "00:01:55 - 00:01:56",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.393,
+      "type": "VIDEO"
+    },
+    {
+      "startFrame": 3566,
+      "endFrame": 3747,
+      "start_time": "00:01:59",
+      "end_time": "00:02:05",
+      "time_interval": "00:01:59 - 00:02:05",
+      "class": "DEVIANT",
+      "subclass": "violence",
+      "confidence": 0.224,
+      "type": "VIDEO"
+    }
+  ],
+  "sourceInfo": {
+    "frameCount": 3848,
+    "fps": 29.97,
+    "video_path": "input.mp4",
+    "video_duration_seconds": 128.4,
+    "processing_time_seconds": 4.3,
+    "video_duration_formatted": "00:02:08",
+    "processing_time_formatted": "00:00:04",
+    "analysis_timestamp": "2026-05-30T09:29:32.277549"
+  }
+}
